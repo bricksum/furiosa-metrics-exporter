@@ -92,6 +92,8 @@ The following table describes the common metric labels:
 
 The following metric labels are optional and enabled only when the corresponding command-line options (`--node-name` and `--kube-resources-label`) are set.
 Additionally, the *namespace*, *pod*, and *container* labels require an environment where the [Kubernetes PodResource API](https://kubernetes.io/blog/2023/08/23/kubelet-podresources-api-ga/) is supported.
+NPUs allocated by either the Furiosa device plugin or the Furiosa DRA driver (`npu.furiosa.ai`) are labeled.
+For NPUs allocated by the DRA driver, the kubelet must report dynamic resources through the PodResource API (the `KubeletPodResourcesDynamicResources` feature gate).
 
 **Optional NPU Metrics Label Attributes**
 
